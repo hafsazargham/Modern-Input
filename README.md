@@ -6,7 +6,6 @@ A minimal, refined text input component built with vanilla HTML, CSS, and JavaSc
 
 ## Preview
 
-Add your demo GIF here:
 
 ![Demo](demo.gif)
 
